@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://umidjumaev34-hue.github.io/xorijda-ish/sitemap.xml
